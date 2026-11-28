@@ -19,7 +19,7 @@
             "open_issues": 329,
             "owner": "bigskysoftware",
             "repo": "htmx",
-            "stars": 49664,
+            "stars": 49663,
             "topics": [
               "hateoas",
               "html",
@@ -76,11 +76,11 @@
             "id": 305154838,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T13:05:05Z",
+            "last_commit": "2026-11-28T12:57:24Z",
             "open_issues": 21,
             "owner": "adamchainz",
             "repo": "django-htmx",
-            "stars": 2018,
+            "stars": 2017,
             "topics": [
               "django"
             ]
@@ -142,7 +142,7 @@
             "open_issues": 0,
             "owner": "openrundev",
             "repo": "openrun",
-            "stars": 1007,
+            "stars": 1008,
             "topics": [
               "appserver",
               "containers",
@@ -395,7 +395,7 @@
             "open_issues": 0,
             "owner": "NomadicDaddy",
             "repo": "htmx-debugger",
-            "stars": 146,
+            "stars": 147,
             "topics": [
               "htmx",
               "hypermedia",
@@ -445,7 +445,7 @@
             "open_issues": 0,
             "owner": "alloyhtml",
             "repo": "css",
-            "stars": 91,
+            "stars": 92,
             "topics": [
               "accessibility",
               "css",
@@ -1816,11 +1816,11 @@
                 "id": 305154838,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T13:05:05Z",
+                "last_commit": "2026-11-28T12:57:24Z",
                 "open_issues": 21,
                 "owner": "adamchainz",
                 "repo": "django-htmx",
-                "stars": 2018,
+                "stars": 2017,
                 "topics": [
                   "django"
                 ]
@@ -2135,7 +2135,7 @@
                 "id": 502114608,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T03:03:37Z",
+                "last_commit": "2026-11-28T10:48:37Z",
                 "open_issues": 0,
                 "owner": "monosans",
                 "repo": "socnet",
@@ -2464,7 +2464,7 @@
                 "id": 853537103,
                 "language": "Zig",
                 "license": "MIT",
-                "last_commit": "2026-05-12T00:06:06Z",
+                "last_commit": "2026-11-27T21:18:57Z",
                 "open_issues": 0,
                 "owner": "dgv",
                 "repo": "zig-htmx-tailwind-example",
@@ -2623,7 +2623,7 @@
                 "id": 336095791,
                 "language": "Java",
                 "license": "MIT",
-                "last_commit": "2026-11-25T21:25:10Z",
+                "last_commit": "2026-11-28T09:12:34Z",
                 "open_issues": 7,
                 "owner": "derkoe",
                 "repo": "quarkus-htmx-todos",
@@ -2688,7 +2688,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T15:27:34.099Z",
+    "last_updated": "2026-11-28T14:26:26.169Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome things about htmx",
@@ -2700,7 +2700,7 @@
       "open_issues": 8,
       "owner": "rajasegar",
       "repo": "awesome-htmx",
-      "stars": 2332,
+      "stars": 2331,
       "topics": [
         "awesome",
         "awesome-list",
