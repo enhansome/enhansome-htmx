@@ -16,10 +16,10 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-20T20:13:14Z",
-            "open_issues": 329,
+            "open_issues": 331,
             "owner": "bigskysoftware",
             "repo": "htmx",
-            "stars": 49663,
+            "stars": 49664,
             "topics": [
               "hateoas",
               "html",
@@ -441,11 +441,11 @@
             "id": 137232873,
             "language": "SCSS",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:24:11Z",
+            "last_commit": "2026-11-29T11:38:27Z",
             "open_issues": 0,
             "owner": "alloyhtml",
             "repo": "css",
-            "stars": 92,
+            "stars": 93,
             "topics": [
               "accessibility",
               "css",
@@ -1843,7 +1843,7 @@
                 "open_issues": 15,
                 "owner": "PyHAT-stack",
                 "repo": "awesome-python-htmx",
-                "stars": 1335,
+                "stars": 1336,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:37:40.528Z"
@@ -2135,7 +2135,7 @@
                 "id": 502114608,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T10:48:37Z",
+                "last_commit": "2026-11-29T06:09:56Z",
                 "open_issues": 0,
                 "owner": "monosans",
                 "repo": "socnet",
@@ -2688,7 +2688,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:26:26.169Z",
+    "last_updated": "2026-11-29T14:28:39.323Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome things about htmx",
